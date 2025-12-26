@@ -1,0 +1,92 @@
+[
+  {
+    "node": "pve02",
+    "storage": "local",
+    "type": "dir",
+    "total": 100861726720,
+    "used": 24614031360,
+    "available": 71076958208,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  },
+  {
+    "node": "pve02",
+    "storage": "local-lvm",
+    "type": "lvmthin",
+    "total": 754735644672,
+    "used": 213439240313,
+    "available": 541296404359,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  },
+  {
+    "node": "pve02",
+    "storage": "glusterfs",
+    "type": "glusterfs",
+    "total": 983318642688,
+    "used": 338067128320,
+    "available": 605059411968,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  },
+  {
+    "node": "pve02",
+    "storage": "BKP",
+    "type": "dir",
+    "total": 0,
+    "used": 0,
+    "available": 0,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  },
+  {
+    "node": "pve02",
+    "storage": "VMs",
+    "type": "dir",
+    "total": 983318642688,
+    "used": 338067128320,
+    "available": 605059411968,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  },
+  {
+    "node": "pve01",
+    "storage": "glusterfs",
+    "type": "glusterfs",
+    "total": 983318642688,
+    "used": 338067128320,
+    "available": 605059411968,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  },
+  {
+    "node": "pve01",
+    "storage": "local",
+    "type": "dir",
+    "total": 72862556160,
+    "used": 17484861440,
+    "available": 51629666304,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  },
+  {
+    "node": "pve01",
+    "storage": "BKP",
+    "type": "dir",
+    "total": 294116724736,
+    "used": 57344,
+    "available": 279101624320,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  },
+  {
+    "node": "pve01",
+    "storage": "local-lvm",
+    "type": "lvmthin",
+    "total": 195051913216,
+    "used": 19641727660,
+    "available": 175410185556,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  },
+  {
+    "node": "pve01",
+    "storage": "VMs",
+    "type": "dir",
+    "total": 983318642688,
+    "used": 338067128320,
+    "available": 605059411968,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  }
+]

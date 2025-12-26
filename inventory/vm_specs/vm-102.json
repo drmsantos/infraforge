@@ -1,0 +1,19 @@
+{
+  "vmid": 102,
+  "name": "oracle-lxc-builder",
+  "node": "pve02",
+  "template_name": "IMPORTED",
+  "template_vmid": null,
+  "template_origin": "import",
+  "storage": "VMs",
+  "bridge": "vmbr0",
+  "resources": {
+    "cores": 2,
+    "memory": 4096,
+    "disk": 20
+  },
+  "network": {},
+  "generated_at": "2025-12-25T23:52:57.415602",
+  "imported": true,
+  "status": "stopped"
+}

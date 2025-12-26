@@ -1,0 +1,32 @@
+[
+  {
+    "node": "pve02",
+    "bridge": "vmbr172",
+    "vlan_aware": 0,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  },
+  {
+    "node": "pve02",
+    "bridge": "vmbr0",
+    "vlan_aware": 0,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  },
+  {
+    "node": "pve02",
+    "bridge": "vmbr10",
+    "vlan_aware": 0,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  },
+  {
+    "node": "pve01",
+    "bridge": "vmbr10",
+    "vlan_aware": 0,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  },
+  {
+    "node": "pve01",
+    "bridge": "vmbr0",
+    "vlan_aware": 0,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "name": "pve02",
+    "status": "online",
+    "cpu": 40,
+    "memory_total": 135112654848,
+    "memory_used": 13737295872,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  },
+  {
+    "name": "pve01",
+    "status": "online",
+    "cpu": 16,
+    "memory_total": 101334908928,
+    "memory_used": 13122248704,
+    "last_seen": "2025-12-26T16:29:32.717411"
+  }
+]

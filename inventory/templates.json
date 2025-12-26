@@ -1,0 +1,47 @@
+[
+  {
+    "vmid": 950,
+    "name": "Temp-ubuntu-16.04",
+    "node": "pve02",
+    "cores": null,
+    "memory": 6442450944,
+    "last_seen": "2025-12-26T16:29:32.717411",
+    "origin": "iso"
+  },
+  {
+    "vmid": 953,
+    "name": "Temp-Ubuntu-22.04",
+    "node": "pve02",
+    "cores": null,
+    "memory": 8594128896,
+    "last_seen": "2025-12-26T16:29:32.717411",
+    "origin": "iso"
+  },
+  {
+    "vmid": 956,
+    "name": "Temp-OracleLinuxR8Up10",
+    "node": "pve02",
+    "cores": null,
+    "memory": 8589934592,
+    "last_seen": "2025-12-26T16:29:32.717411",
+    "origin": "iso"
+  },
+  {
+    "vmid": 957,
+    "name": "Temp-OracleLinux9Up5",
+    "node": "pve02",
+    "cores": null,
+    "memory": 6442450944,
+    "last_seen": "2025-12-26T16:29:32.717411",
+    "origin": "iso"
+  },
+  {
+    "vmid": 9000,
+    "name": "tpl-ubuntu-2204-cloudinit",
+    "node": "pve01",
+    "cores": null,
+    "memory": 2147483648,
+    "last_seen": "2025-12-26T16:29:32.717411",
+    "origin": "cloud-init"
+  }
+]

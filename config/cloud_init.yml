@@ -1,0 +1,3 @@
+cloud_init:
+  user: operador
+  ssh_public_key_path: ~/.ssh/id_rsa.pub

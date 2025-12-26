@@ -1,0 +1,26 @@
+{
+  "vmid": 190,
+  "name": "VM-190",
+  "node": "pve01",
+  "template_vmid": 9000,
+  "template_name": "tpl-ubuntu-2204-cloudinit",
+  "template_origin": "cloud-init",
+  "resources": {
+    "cores": 2,
+    "memory": 2048,
+    "disk": 20
+  },
+  "storage": "local-lvm",
+  "bridge": "vmbr0",
+  "generated_at": "2025-12-26T06:00:56.153296",
+  "network": {
+    "ip": "192.168.15.190",
+    "cidr": 24,
+    "gateway": "192.168.15.1",
+    "dns": "192.168.15.1"
+  },
+  "cloud_init": {
+    "user": "operador",
+    "ssh_public_key": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCxi3pW8jR88qBR+WieS0QHs2HA9LebtbRNIz8bne6naDK4nR85p+mIt3Poj/ThnCymR16lQKc/MlS8dJm04AaDyK281SKiaFryK6xtK+m0nTroa7GGBfACirP2TkNAqL5hsjKwP5lP+SY2zPKfBpYL7DWbsmmhJpCz8eDnySxEtn/wfBOMuYAYbtR7ikeVP5bJsyg9ZoSY6OWVWcqxkjJnsTYCC5OPyslMBruXVw1tLisQ1tP6yua6Pe7KkO0sJ/vvOjG6OOt1uhaMfySA6yo92UWWqv3WVuDcnC1+6TiR6qU2kT37M0yfnidKgb9iOlrCyHhZp1qGCpMsMRPWNq+Z7Xzg7cwxtpWoSuSdceEDfwV4jOeHkgiVGYNG38nnVk4aNH9N42BKZj7cRTdyg9eXKZdMn6sEr5iwe7wzNDN1XVn8C7XG/S9uECpZgRHKfEIA/mu5zr5O7fBBaDZCD65sYsANdjG7ZCqUczklTFEsaM7TZ3qzLY+gvJCyc9YSxZBa4qW55fGopR+TNB8dbnRaZeQIzZcD7GtFRIOD2SmwyUUjxVcTk407/3DeFQoJRSlxIp6yIqzTpViV99FpxqjaVXFuirXzfAhFDBInfWNVaj6IZHTFRJ+bmCU4mRrY9RPISAK2quIIOmEvEAggTjofHvVaTUUFS6dH+Z25OSGEMw== operador@infra-controller"
+  }
+}

@@ -1,0 +1,6 @@
+proxmox:
+  host: 192.168.15.201
+  port: 8006
+  verify_ssl: false
+  token_id: root@pam!infraforge
+  token_secret: 3ba902f7-96ee-4987-92b1-731ef93a09bb
